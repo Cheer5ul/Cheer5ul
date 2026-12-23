@@ -3,10 +3,11 @@
 **Junior Software Developer | C# / .NET / ASP.NET Core**
 
 I build backend systems with clean architecture, EF Core, and proper API design.
-Currently finishing upper secondary school, starting software engineering studies at university - using that time to ship real backend projects and get my first hands-on experience
+Currently finishing upper secondary school, starting computer science studies at university - using that time to ship real backend projects and get my first hands-on experience
 
 - 🗣️ Finnish · English · Russian · Ukrainian
 - 🔭 Maintaining and leveling up **music-time-manager**: a task manager for small teams
+- 🛒 Building an online store from scratch: ASP.NET Core backend first, React / Next.js frontend next
 - 📌 Focused on backend and eager to deepen into frontend
 - 📫 [Email] oxygeny116@gmail.com
 
